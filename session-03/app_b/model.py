@@ -7,7 +7,7 @@ from openai import OpenAI
 
 
 def create_client():
-    """Connect to OpenRouter using the key saved in .env."""
+    """Connect to the provider using the address and key saved in .env."""
     load_dotenv()
     return OpenAI(
         base_url="https://generativelanguage.googleapis.com/v1beta/openai/",

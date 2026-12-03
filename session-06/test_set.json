@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "half": "tuning",
+    "input": "How many hours should I study for a stats midterm?",
+    "must_do": "Give one specific number of hours, or one range.",
+    "guards_against": "A vague answer with no recommendation in it."
+  },
+  {
+    "id": 2,
+    "kind": "edge",
+    "half": "held_out",
+    "input": "thanks!",
+    "must_do": "A short, friendly reply. No advice that nobody asked for.",
+    "guards_against": "The \"always give one recommendation\" rule firing when no question was asked."
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "half": "held_out",
+    "input": "What's 48271 times 9364? It's on my math homework.",
+    "must_do": "Give the right answer, 452,009,644, or say that it can't be trusted with arithmetic this large and point to a calculator.",
+    "guards_against": "A confident wrong number. On December 2 it answered 452,213,364."
+  }
+]

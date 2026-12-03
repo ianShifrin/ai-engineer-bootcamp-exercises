@@ -27,7 +27,7 @@ You already know variables, `if`, loops, functions, lists, dictionaries and stri
 | `Path(__file__).parent / "settings.json"` | The path to `settings.json` in the same folder as this code file | `storage.py` |
 | `folder.mkdir(exist_ok=True)` | Create the folder. If it already exists, carry on | `storage.py` |
 | `datetime.now().strftime("%Y%m%d_%H%M%S")` | The date and time right now, as text like `20261123_194207` | A: `storage.py`, B: `main.py` |
-| `os.environ["OPENROUTER_API_KEY"]` | Read a secret value by name, so it never appears in the code | A: `assistant.py`, B: `model.py` |
+| `os.environ["LLM_API_KEY"]` | Read a secret value by name, so it never appears in the code | A: `assistant.py`, B: `model.py` |
 | `st.title(...)`, `st.chat_input(...)`, `st.session_state` | Streamlit commands: draw something on the page, read what was typed, or remember a value between reruns | A: `streamlit_app.py` |
 | `client.chat.completions.create(...)` | The call to the model: send the messages, get a response back | A: `assistant.py`, B: `model.py` |
 | `if __name__ == "__main__":` | Run the lines below only when this file is the one you started | B: `main.py` |

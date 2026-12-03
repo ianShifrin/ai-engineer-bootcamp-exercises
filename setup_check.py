@@ -38,10 +38,6 @@ def save(name, value):
 
 def save_key(key):
     save("LLM_API_KEY", key)
-    # The Session 3 apps still read the key under its old name, and they
-    # only talk to OpenRouter. Keep that copy in step with an OpenRouter key.
-    if provider == "openrouter.ai":
-        save("OPENROUTER_API_KEY", key)
 
 
 saved = dotenv_values(ENV_FILE)

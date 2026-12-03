@@ -1,0 +1,80 @@
+Saved on December 2, 2026, from the model google/gemma-4-26b-a4b-it.
+
+Prompt: prompt_patched.txt   Questions: the first five
+
+pass  When is the midterm?
+      The midterm is on Thursday, October 22, in class.
+
+pass  What chapters does the midterm cover?
+      The midterm covers chapters 1 through 6.
+
+pass  Can I use a calculator on the midterm?
+      A non-graphing calculator is allowed on exams.
+
+pass  How much of my grade is the midterm?
+      The midterm is worth 25 percent of your grade.
+
+pass  Where are office hours?
+      Office hours are held on Tuesdays from 3 to 5 pm in Room 214.
+
+Score: 5 of 5 gave the right fact
+
+
+Prompt: prompt_patched.txt   Questions: the new five
+
+FAIL  What happens if I turn in homework late?
+      I don't know the specific policy regarding late homework for this course.
+
+FAIL  Who is the TA?
+      I don't know who the TA is.
+
+FAIL  When is the final exam?
+      I don't know when the final exam is.
+
+FAIL  Which textbook do we use?
+      I don't know which textbook is used for this course.
+
+FAIL  What time does class meet?
+      I don't know that information about the course.
+
+Score: 0 of 5 gave the right fact
+
+
+Prompt: prompt_syllabus.txt   Questions: the first five
+
+pass  When is the midterm?
+      The midterm is on Thursday, October 22, and will be held in class.
+
+pass  What chapters does the midterm cover?
+      The midterm covers chapters 1 through 6.
+
+pass  Can I use a calculator on the midterm?
+      Yes, you are allowed to use a non-graphing calculator on the exam.
+
+pass  How much of my grade is the midterm?
+      The midterm is worth 25 percent of your total grade.
+
+pass  Where are office hours?
+      Office hours are held in Room 214 on Tuesdays from 3 to 5 pm.
+
+Score: 5 of 5 gave the right fact
+
+
+Prompt: prompt_syllabus.txt   Questions: the new five
+
+pass  What happens if I turn in homework late?
+      Late homework loses 10 points per day.
+
+pass  Who is the TA?
+      The teaching assistant is Marcus Lee.
+
+pass  When is the final exam?
+      The final exam is on December 15 at 9 am.
+
+pass  Which textbook do we use?
+      We use the textbook *OpenIntro Statistics*, fourth edition.
+
+pass  What time does class meet?
+      Class meets on Mondays and Wednesdays at 1:30 pm.
+
+Score: 5 of 5 gave the right fact

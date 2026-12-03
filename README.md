@@ -40,9 +40,10 @@ To switch provider, type `python setup_check.py --switch` and answer the three q
 - Git ignores `.env`, so syncing your fork never resets these lines.
 - If an app stops with `KeyError: 'LLM_API_KEY'`, `'LLM_BASE_URL'` or `'LLM_MODEL'`, your `.env` is from before Session 4. Type `python setup_check.py` once and it adds the missing lines.
 
-The Session 3 apps are older and always use OpenRouter. They read a key named `OPENROUTER_API_KEY` from `.env`, the address is written in `assistant.py` and `model.py`, and the model name is in each app's `settings.json`.
+The Session 3 apps read the key and the base URL from `.env` too, but they keep the model name in each app's `settings.json`. If you switch provider, change the model name there as well.
 
 ## Sessions
 
 - `session-03`: reading code you didn't write. App A, App B and its prediction sheets, the path drills, and the syntax card.
 - `session-04`: five broken apps to debug. Start with `session-04/README.md`.
+- `session-06`: the test set examples from class. Two prompts with the same score, and the study buddy with its rubric. Start with `session-06/README.md`.

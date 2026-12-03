@@ -5,12 +5,12 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
-# Read the key from the .env file, then connect to OpenRouter with it.
+# Read the address and the key from the .env file, then connect with them.
 # The key never appears in this file.
 load_dotenv()
 client = OpenAI(
-    base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url=os.environ["LLM_BASE_URL"],
+    api_key=os.environ["LLM_API_KEY"],
 )
 
 
